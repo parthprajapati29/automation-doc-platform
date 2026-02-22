@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Automation Doc Platform",
+    "slug": "automation-doc-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "automation-doc-platform",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
