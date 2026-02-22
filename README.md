@@ -130,7 +130,7 @@ See `docs/DEPLOYMENT.md` for step-by-step GitHub Pages and Render/Railway instru
 
 ```bash
 git init
-git remote add origin https://github.com/YOUR_USERNAME/automation-doc-platform.git
+git remote add origin https://github.com/parthprajapati29/automation-doc-platform.git
 git branch -M main
 git add .
 git commit -m "Initial project setup with frontend and backend structure"

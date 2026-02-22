@@ -39,7 +39,7 @@ Add in Render dashboard → **Environment**:
 | `MONGO_URI` | Your MongoDB Atlas connection string |
 | `JWT_SECRET`| Long random string (e.g. from `openssl rand -hex 32`) |
 | `JWT_EXPIRE`| `7d` (optional) |
-| `CORS_ORIGIN` | Your GitHub Pages URL, e.g. `https://YOUR_USERNAME.github.io` |
+| `CORS_ORIGIN` | Your GitHub Pages URL, e.g. `https://parthprajapati29.github.io` |
 
 Save and deploy. Note the service URL (e.g. `https://automation-doc-platform-xxxx.onrender.com`).
 
@@ -93,7 +93,7 @@ git init
 git add -A
 git commit -m "Deploy web build"
 git branch -M main
-git push -f https://github.com/YOUR_USERNAME/automation-doc-platform.git main:gh-pages
+git push -f https://github.com/parthprajapati29/automation-doc-platform.git main:gh-pages
 ```
 
 Then in GitHub: **Settings** → **Pages** → Source: **Deploy from a branch** → Branch: `gh-pages` → folder `/ (root)` → Save.
@@ -136,7 +136,7 @@ Add repository secret `EXPO_PUBLIC_API_URL` = your backend URL. After push to `m
 
 Ensure your backend `CORS_ORIGIN` includes the exact GitHub Pages URL:
 
-- `https://YOUR_USERNAME.github.io`
+- `https://parthprajapati29.github.io`
 - Or custom domain if you use one.
 
 ---
@@ -157,11 +157,11 @@ From project root:
 
 ```bash
 git init
-git remote add origin https://github.com/YOUR_USERNAME/automation-doc-platform.git
+git remote add origin https://github.com/parthprajapati29/automation-doc-platform.git
 git branch -M main
 git add .
 git commit -m "Initial project setup with frontend and backend structure"
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
+Use your repo: https://github.com/parthprajapati29/automation-doc-platform

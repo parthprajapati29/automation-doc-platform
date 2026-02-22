@@ -12,10 +12,8 @@ git commit -m "Initial project setup with frontend and backend structure"
 
 ## 2. Connect to GitHub and push
 
-Replace `YOUR_USERNAME` with your GitHub username.
-
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/automation-doc-platform.git
+git remote add origin https://github.com/parthprajapati29/automation-doc-platform.git
 git branch -M main
 git push -u origin main
 ```
@@ -30,5 +28,5 @@ git push -u origin main
 
 ## 3. Verify
 
-- Open `https://github.com/YOUR_USERNAME/automation-doc-platform` and confirm all folders and files are present.
+- Open https://github.com/parthprajapati29/automation-doc-platform and confirm all folders and files are present.
 - Do not commit `.env` or `node_modules` (they are in `.gitignore`).
